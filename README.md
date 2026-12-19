@@ -70,12 +70,4 @@ title('Discrete cross correlated waveform')
 <img width="1365" height="719" alt="dsp_exp_2" src="https://github.com/user-attachments/assets/e1f66b52-b4fe-4c51-b46a-096658b28d2c" />
 
 ## RESULT:
-Thus, the auto-correlation and cross-correlation of the given discrete-time sequences x1[n] and x2[n] were performed using MATLAB. The output waveforms were obtained and verified successfully.
-
-Auto-Correlation Output:
-
-Rxx = [16.83, 26.70, -14.28, 7.52, 63.35, 7.52, -14.28, 26.70, 16.83].
-
-Cross-Correlation Output:
-
-Rxy = [19.80, 40.05, 13.14, 4.83, 35.63, 56.03, 19.53, -5.02, 19.65, 17.22, 6.12, 0, 0].
+<img width="1156" height="867" alt="WhatsApp Image 2026-12-19 at 11 11 47 AM" src="https://github.com/user-attachments/assets/11c52642-0255-4a7d-afd4-14db7b9a8198" />
